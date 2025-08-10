@@ -1,0 +1,14 @@
+---
+const { title = "Yippie Yappers", description = "Dog walking & pet sitting in the northwest suburbs." } = Astro.props;
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-dvh bg-white text-slate-900 antialiased">
+    <slot />
+  </body>
+</html>
